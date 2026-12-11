@@ -1,0 +1,410 @@
+[
+  {
+    "id": "prd_001",
+    "name": "Adult Dog Food",
+    "categoryId": "food",
+    "shelterId": "shl_lefke",
+    "description": "Balanced dry food helps adult dogs stay nourished through busy shelter days. Each bag provides dependable meals while they wait for a home.",
+    "imagePath": "assets/images/products/dog_food_adult.jpg",
+    "priceMinor": 45000,
+    "unitAmount": 5,
+    "unit": "kg",
+    "unitLabel": "5 kg bag",
+    "goalAmount": 100,
+    "initialFulfilledAmount": 65,
+    "isUrgent": true,
+    "animalTypes": [
+      "dog"
+    ]
+  },
+  {
+    "id": "prd_002",
+    "name": "Puppy Food",
+    "categoryId": "food",
+    "shelterId": "shl_nicosia",
+    "description": "Gentle puppy food supports growing bodies and playful afternoons. Small pieces make mealtimes easier for young arrivals.",
+    "imagePath": "assets/images/products/puppy_food.jpg",
+    "priceMinor": 36000,
+    "unitAmount": 3,
+    "unit": "kg",
+    "unitLabel": "3 kg bag",
+    "goalAmount": 60,
+    "initialFulfilledAmount": 24,
+    "isUrgent": true,
+    "animalTypes": [
+      "dog"
+    ]
+  },
+  {
+    "id": "prd_003",
+    "name": "Cat Food",
+    "categoryId": "food",
+    "shelterId": "shl_kyrenia",
+    "description": "Nutritious dry food gives shelter cats a comforting daily routine. Each bag helps keep bowls full.",
+    "imagePath": "assets/images/products/cat_food.jpg",
+    "priceMinor": 28000,
+    "unitAmount": 2,
+    "unit": "kg",
+    "unitLabel": "2 kg bag",
+    "goalAmount": 50,
+    "initialFulfilledAmount": 30,
+    "isUrgent": false,
+    "animalTypes": [
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_004",
+    "name": "Kitten Food",
+    "categoryId": "food",
+    "shelterId": "shl_famagusta",
+    "description": "Small kibble supports kittens as they grow stronger. Regular meals help new arrivals settle into care.",
+    "imagePath": "assets/images/products/kitten_food.jpg",
+    "priceMinor": 18000,
+    "unitAmount": 1,
+    "unit": "kg",
+    "unitLabel": "1 kg bag",
+    "goalAmount": 30,
+    "initialFulfilledAmount": 12,
+    "isUrgent": true,
+    "animalTypes": [
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_005",
+    "name": "Wet Dog Food Pack",
+    "categoryId": "food",
+    "shelterId": "shl_nicosia",
+    "description": "Soft wet food brings variety to daily meals. It is especially welcome for dogs who struggle with dry kibble.",
+    "imagePath": "assets/images/products/wet_dog_food.jpg",
+    "priceMinor": 24000,
+    "unitAmount": 2,
+    "unit": "kg",
+    "unitLabel": "2 kg pack",
+    "goalAmount": 40,
+    "initialFulfilledAmount": 26,
+    "isUrgent": false,
+    "animalTypes": [
+      "dog"
+    ]
+  },
+  {
+    "id": "prd_006",
+    "name": "Senior Dog Food",
+    "categoryId": "food",
+    "shelterId": "shl_kyrenia",
+    "description": "Thoughtfully balanced food supports older dogs. Each bag helps provide gentle, regular nourishment.",
+    "imagePath": "assets/images/products/senior_dog_food.jpg",
+    "priceMinor": 42000,
+    "unitAmount": 4,
+    "unit": "kg",
+    "unitLabel": "4 kg bag",
+    "goalAmount": 48,
+    "initialFulfilledAmount": 20,
+    "isUrgent": false,
+    "animalTypes": [
+      "dog"
+    ]
+  },
+  {
+    "id": "prd_007",
+    "name": "Warm Blanket",
+    "categoryId": "shelter",
+    "shelterId": "shl_lefke",
+    "description": "A soft blanket makes a quiet sleeping corner feel welcoming. It helps animals rest comfortably on cooler nights.",
+    "imagePath": "assets/images/products/warm_blanket.jpg",
+    "priceMinor": 18000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 40,
+    "initialFulfilledAmount": 18,
+    "isUrgent": true,
+    "animalTypes": [
+      "dog",
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_008",
+    "name": "Comfort Bed",
+    "categoryId": "shelter",
+    "shelterId": "shl_nicosia",
+    "description": "A cushioned bed gives tired paws a place to relax. Washable fabric helps volunteers keep sleeping areas fresh.",
+    "imagePath": "assets/images/products/comfort_bed.jpg",
+    "priceMinor": 65000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 25,
+    "initialFulfilledAmount": 9,
+    "isUrgent": false,
+    "animalTypes": [
+      "dog",
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_009",
+    "name": "Cat Scratching Post",
+    "categoryId": "shelter",
+    "shelterId": "shl_famagusta",
+    "description": "A sturdy scratching post lets cats stretch and scratch comfortably. It also brings enrichment to shared indoor spaces.",
+    "imagePath": "assets/images/products/scratching_post.jpg",
+    "priceMinor": 55000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 10,
+    "initialFulfilledAmount": 3,
+    "isUrgent": false,
+    "animalTypes": [
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_010",
+    "name": "Travel Carrier",
+    "categoryId": "shelter",
+    "shelterId": "shl_kyrenia",
+    "description": "A secure carrier helps volunteers take animals to appointments. Its sheltered interior offers a calm place during travel.",
+    "imagePath": "assets/images/products/travel_carrier.jpg",
+    "priceMinor": 85000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 12,
+    "initialFulfilledAmount": 7,
+    "isUrgent": false,
+    "animalTypes": [
+      "dog",
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_011",
+    "name": "Water Bowl",
+    "categoryId": "shelter",
+    "shelterId": "shl_famagusta",
+    "description": "A durable bowl keeps fresh water within easy reach. Extra bowls help volunteers refresh several spaces throughout the day.",
+    "imagePath": "assets/images/products/water_bowl.jpg",
+    "priceMinor": 9000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 30,
+    "initialFulfilledAmount": 21,
+    "isUrgent": false,
+    "animalTypes": [
+      "dog",
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_012",
+    "name": "Feeding Bowl",
+    "categoryId": "shelter",
+    "shelterId": "shl_lefke",
+    "description": "An easy-clean bowl makes regular mealtimes simpler. Each one helps give animals their own feeding space.",
+    "imagePath": "assets/images/products/feeding_bowl.jpg",
+    "priceMinor": 9000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 30,
+    "initialFulfilledAmount": 12,
+    "isUrgent": false,
+    "animalTypes": [
+      "dog",
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_013",
+    "name": "Flea & Tick Treatment",
+    "categoryId": "health",
+    "shelterId": "shl_nicosia",
+    "description": "Flea and tick care supports the shelter team\u2019s routine animal care. Treatments are selected and administered by qualified carers.",
+    "imagePath": "assets/images/products/flea_treatment.jpg",
+    "priceMinor": 22000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 50,
+    "initialFulfilledAmount": 22,
+    "isUrgent": true,
+    "animalTypes": [
+      "dog",
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_014",
+    "name": "Vitamin Supplement",
+    "categoryId": "health",
+    "shelterId": "shl_lefke",
+    "description": "Supplements help carers meet individual nutritional needs. The shelter team uses them with veterinary guidance.",
+    "imagePath": "assets/images/products/vitamin_supplement.jpg",
+    "priceMinor": 17000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 20,
+    "initialFulfilledAmount": 8,
+    "isUrgent": false,
+    "animalTypes": [
+      "dog",
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_015",
+    "name": "First Aid Kit",
+    "categoryId": "health",
+    "shelterId": "shl_kyrenia",
+    "description": "A stocked kit helps carers respond to minor incidents while arranging veterinary care. Fresh supplies keep the care room ready.",
+    "imagePath": "assets/images/products/first_aid_kit.jpg",
+    "priceMinor": 48000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 6,
+    "initialFulfilledAmount": 2,
+    "isUrgent": true,
+    "animalTypes": [
+      "dog",
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_016",
+    "name": "Deworming Tablets",
+    "categoryId": "health",
+    "shelterId": "shl_famagusta",
+    "description": "Deworming supplies support routine veterinary care. Qualified carers choose the appropriate treatment for each animal.",
+    "imagePath": "assets/images/products/deworming_tablets.jpg",
+    "priceMinor": 12000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 40,
+    "initialFulfilledAmount": 30,
+    "isUrgent": false,
+    "animalTypes": [
+      "dog",
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_017",
+    "name": "Play Kit",
+    "categoryId": "toys",
+    "shelterId": "shl_lefke",
+    "description": "A varied play kit brings activity and curiosity to shelter days. Shared play also helps animals build confidence with carers.",
+    "imagePath": "assets/images/products/play_kit.jpg",
+    "priceMinor": 25000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 15,
+    "initialFulfilledAmount": 5,
+    "isUrgent": false,
+    "animalTypes": [
+      "dog",
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_018",
+    "name": "Chew Toy Set",
+    "categoryId": "toys",
+    "shelterId": "shl_nicosia",
+    "description": "Durable chew toys give dogs an engaging daily activity. A fresh set adds variety to supervised playtime.",
+    "imagePath": "assets/images/products/chew_toy_set.jpg",
+    "priceMinor": 19000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 20,
+    "initialFulfilledAmount": 14,
+    "isUrgent": false,
+    "animalTypes": [
+      "dog"
+    ]
+  },
+  {
+    "id": "prd_019",
+    "name": "Cat Teaser Wand",
+    "categoryId": "toys",
+    "shelterId": "shl_kyrenia",
+    "description": "A teaser wand encourages cats to chase and explore. Short play sessions help shy residents feel more at ease.",
+    "imagePath": "assets/images/products/cat_teaser_wand.jpg",
+    "priceMinor": 8500,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 15,
+    "initialFulfilledAmount": 6,
+    "isUrgent": false,
+    "animalTypes": [
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_020",
+    "name": "Cat Litter",
+    "categoryId": "hygiene",
+    "shelterId": "shl_famagusta",
+    "description": "Absorbent litter helps keep indoor cat spaces comfortable. Regular fresh trays make daily care easier.",
+    "imagePath": "assets/images/products/cat_litter.jpg",
+    "priceMinor": 32000,
+    "unitAmount": 10,
+    "unit": "L",
+    "unitLabel": "10 L bag",
+    "goalAmount": 200,
+    "initialFulfilledAmount": 90,
+    "isUrgent": true,
+    "animalTypes": [
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_021",
+    "name": "Cleaning Supplies",
+    "categoryId": "hygiene",
+    "shelterId": "shl_nicosia",
+    "description": "Everyday cleaning supplies help volunteers care for busy shared spaces. A clean environment makes rest and recovery more comfortable.",
+    "imagePath": "assets/images/products/cleaning_supplies.jpg",
+    "priceMinor": 21000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 25,
+    "initialFulfilledAmount": 10,
+    "isUrgent": false,
+    "animalTypes": [
+      "dog",
+      "cat"
+    ]
+  },
+  {
+    "id": "prd_022",
+    "name": "Pet Shampoo",
+    "categoryId": "hygiene",
+    "shelterId": "shl_lefke",
+    "description": "Gentle pet shampoo helps carers freshen muddy coats. Bath time can be a small step toward feeling settled and comfortable.",
+    "imagePath": "assets/images/products/pet_shampoo.jpg",
+    "priceMinor": 14000,
+    "unitAmount": 1,
+    "unit": "pcs",
+    "unitLabel": "1 pcs",
+    "goalAmount": 20,
+    "initialFulfilledAmount": 11,
+    "isUrgent": false,
+    "animalTypes": [
+      "dog",
+      "cat"
+    ]
+  }
+]

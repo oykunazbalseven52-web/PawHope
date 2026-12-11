@@ -1,0 +1,32 @@
+[
+  {
+    "id": "food",
+    "name": "Food & Nutrition",
+    "iconName": "restaurant",
+    "colorHex": "#EBA66B"
+  },
+  {
+    "id": "shelter",
+    "name": "Shelter & Comfort",
+    "iconName": "home",
+    "colorHex": "#E9D5BD"
+  },
+  {
+    "id": "health",
+    "name": "Health & Care",
+    "iconName": "medical_services",
+    "colorHex": "#829B80"
+  },
+  {
+    "id": "toys",
+    "name": "Toys & Enrichment",
+    "iconName": "pets",
+    "colorHex": "#EBA66B"
+  },
+  {
+    "id": "hygiene",
+    "name": "Hygiene & Essentials",
+    "iconName": "water_drop",
+    "colorHex": "#E9D5BD"
+  }
+]

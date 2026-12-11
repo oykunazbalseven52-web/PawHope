@@ -1,0 +1,54 @@
+[
+  {
+    "id": "shl_lefke",
+    "name": "Lefke Paws Shelter",
+    "city": "Lefke",
+    "region": "Cyprus",
+    "description": "In this fictional hillside refuge, volunteers greet every new arrival with patience and a warm meal. Quiet garden walks help shy dogs and cats begin to trust again.",
+    "imagePath": "assets/images/shelters/lefke.jpg",
+    "coverImagePath": "assets/images/shelters/lefke.jpg",
+    "dogCount": 48,
+    "catCount": 22,
+    "foundedYear": 2014,
+    "isFictional": true
+  },
+  {
+    "id": "shl_nicosia",
+    "name": "Nicosia Animal Haven",
+    "city": "Nicosia",
+    "region": "Cyprus",
+    "description": "This fictional city haven offers a gentle pause for animals between homes. Neighbours bring supplies while carers make time for play, rest and companionship.",
+    "imagePath": "assets/images/shelters/nicosia.jpg",
+    "coverImagePath": "assets/images/shelters/nicosia.jpg",
+    "dogCount": 65,
+    "catCount": 40,
+    "foundedYear": 2011,
+    "isFictional": true
+  },
+  {
+    "id": "shl_kyrenia",
+    "name": "Kyrenia Rescue Center",
+    "city": "Kyrenia",
+    "region": "Cyprus",
+    "description": "At this fictional coastal rescue, each animal has a small daily routine to rely on. Volunteers share shady walks and quiet company while residents wait for loving homes.",
+    "imagePath": "assets/images/shelters/kyrenia.jpg",
+    "coverImagePath": "assets/images/shelters/kyrenia.jpg",
+    "dogCount": 37,
+    "catCount": 31,
+    "foundedYear": 2016,
+    "isFictional": true
+  },
+  {
+    "id": "shl_famagusta",
+    "name": "Famagusta Animal Friends",
+    "city": "Famagusta",
+    "region": "Cyprus",
+    "description": "This fictional shelter imagines a welcoming community around every rescued animal. Carers fill the days with fresh meals, clean beds and small moments of kindness.",
+    "imagePath": "assets/images/shelters/famagusta.jpg",
+    "coverImagePath": "assets/images/shelters/famagusta.jpg",
+    "dogCount": 52,
+    "catCount": 18,
+    "foundedYear": 2018,
+    "isFictional": true
+  }
+]
