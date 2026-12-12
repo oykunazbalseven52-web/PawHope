@@ -18,25 +18,6 @@ Development training**.
 
 ---
 
-## Screenshots
-
-| Onboarding | Home | Explore | Product Detail |
-|---|---|---|---|
-| ![Onboarding](screenshots/01_onboarding.png) | ![Home](screenshots/02_home.png) | ![Explore](screenshots/03_explore.png) | ![Product Detail](screenshots/04_product_detail.png) |
-
-| Shelters | Shelter Detail | Support Cart | Support Success |
-|---|---|---|---|
-| ![Shelters](screenshots/05_shelters.png) | ![Shelter Detail](screenshots/06_shelter_detail.png) | ![Support Cart](screenshots/07_support_cart.png) | ![Support Success](screenshots/08_support_success.png) |
-
-| Profile & My Impact | Shelter Owner Login | Owner Dashboard | Need Editor |
-|---|---|---|---|
-| ![Profile](screenshots/09_profile_impact.png) | ![Owner Login](screenshots/10_owner_login.png) | ![Owner Dashboard](screenshots/11_owner_dashboard.png) | ![Need Editor](screenshots/12_need_editor.png) |
-
-All screenshots are taken from the real application running on an Android
-emulator.
-
----
-
 ## Features
 
 ### For supporters
@@ -141,7 +122,7 @@ lib/
   screens/       one folder per screen
   widgets/       reusable components (buttons, cards, progress, chart, navigation)
 test/            unit tests (models, services, state) and widget tests
-screenshots/     screenshots used in this README
+screenshots/     application screenshots
 ```
 
 Detailed requirements, data models and design decisions are documented in
